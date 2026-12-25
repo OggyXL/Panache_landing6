@@ -1,0 +1,655 @@
+{
+ "besan-chilla": {
+  "src": "/recipes/besan-chilla.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoKAAgAA4BaJbACdADcowwWJwAA+wD11H1zhAcnQrPkqGVU4GiBYWkFzcjwc4tt263xBCozkist18qvs5sWiaoBuAA=",
+  "author": "Mdsmds0",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gram_flour_Chilla_(Besan_ka_Cheela).JPG"
+ },
+ "aloo-paratha": {
+  "src": "/recipes/aloo-paratha.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoKAAgAA4BaJZACdADbQOUAAPz9tvpeV4s1JdprWRCBqvvgHSxV2RJQHV8F0XdsJVk1AAAA",
+  "author": "DineshGowd",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aloo_Paratha_Curd.jpg"
+ },
+ "upma": {
+  "src": "/recipes/upma.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoKAAgAA4BaJQBOgB6JI0SiAAD+3O1Abll9/v+h8k1zHwvbSRIo8JQJS/ji2orKP670YX2foVtRv/YjhdYAPObzVSgAmAAA",
+  "author": "Intodustin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Indian_Upma.JPG"
+ },
+ "poha": {
+  "src": "/recipes/poha.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoKAAgAA4BaJbACdAEfbom33pgA/cNie8FjtC9aEa9P+8Wwamsq8jjOFbeIOg5hXWJpxIL03sCf+Fz/ep5KmEItr5wAAA==",
+  "author": "Subhrajyoti07",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Home_made_poha_served_on_a_steel_bowl_with_a_spoon_placed_on_a_table.jpg"
+ },
+ "methi-thepla": {
+  "src": "/recipes/methi-thepla.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoKAAgAA4BaJZACdADdH9ugimAA+xXKV5WHR3lBW/jq/aJNfIOl5LQBJjfAYJMNUyhDKaEDxdmJnAejNRXGyd3vBs2Db8L+W5G+MMs4AAA=",
+  "author": "Rocky231293",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Thepla_main.jpg"
+ },
+ "idli-sambar": {
+  "src": "/recipes/idli-sambar.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoKAAgAA4BaJQBOgCBUmY7NuAAA+85TdoucE46WMdWS52W6gexGMnI72aNIInFgC6UkAMZ4Biic9bWvowMb5jGFm4NtUagAAAA=",
+  "author": "Harsha K R from Bangalore, India",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Breakfast_South_India.jpg"
+ },
+ "egg-bhurji": {
+  "src": "/recipes/egg-bhurji.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoKAAgAA4BaJbACdAELMSI4rgD+0P/FJmincGje0M4jr6/nJyeorXlwQAaDobMqn2MGAfrL8WpxtXGZ3OXVhj4J/pK3ItiDsgAAAA==",
+  "author": "Abhay Naik",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:EGG_BURJI_LEMONAR.JPG"
+ },
+ "moong-dal-chilla": {
+  "src": "/recipes/moong-dal-chilla.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoKAAgAA4BaJaACdADcpCj6sygAAPkNB5nCfvDNlDZgXrq+x/HPNs5CdOByiFldSECFFoK0hk8ckd3x+yjkTllX9ApRhFfgAAA=",
+  "author": "ukanda",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pesarattu_and_Ginger_chutney.jpg",
+  "shows": "pesarattu, made from whole green moong"
+ },
+ "rava-idli": {
+  "src": "/recipes/rava-idli.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoKAAgAA4BaJZACdAYt9bY1QQAA/rHLVHf5hZ+u4KCUJRGVKvnuyrGGQU9MsElp6hK7l7lwjd0Y8ycrN93sv9pb7VREuRCScvbl6AAA",
+  "author": "Amanrvet",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rava_idlis.jpg"
+ },
+ "misal-pav": {
+  "src": "/recipes/misal-pav.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoKAAgAA4BaJZgCdAELVFcmZwAA/sp+yzGXl30z1pJ77DnSMFcPKTxiW44XcUv+QLXNXwzFRadaaKYuQWIA+hcpDL+cKl4383DbFGAnrvgAAA==",
+  "author": "Ankushkr2020",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spicy_Misal_Pav.jpg"
+ },
+ "uttapam": {
+  "src": "/recipes/uttapam.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoKAAgAA4BaJaACdAChfO7j4AD8Isxf6CpRxnd+oTaQ7fhw3+g4YGXdaCDVbWCe+TD9u61LCHSVTf+c6jiie1lO1dcLa4ajP8SL+iQA",
+  "author": "Mahi Tatavarty",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%22Uthappam_Overload_%22.jpg"
+ },
+ "dhokla": {
+  "src": "/recipes/dhokla.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoKAAgAA4BaJZACdACqn6/QAP3wYzeVxAu/objDZfAFf0adEwOO9u7Fo760Z+d2nB+DG1v4WPY7hqE7bLkAAA==",
+  "author": "Biswarup Ganguly",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Besan_Dhokla_-_Howrah_2015-04-26_8472.JPG"
+ },
+ "puri-bhaji": {
+  "src": "/recipes/puri-bhaji.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoKAAgAA4BaJZACdAD0Yu/REAAA/OXOx4sLo2aQaqnuZdvQNdgbO2xVFJh1WWkflJt4XBF7h0xTGbKyP1y755UgAAA=",
+  "author": "Ravi Talwar",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bedai_and_Sabzi.JPG"
+ },
+ "dal-tadka": {
+  "src": "/recipes/dal-tadka.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoKAAgAA4BaJbACdAEQzR+KfHQAAPzd/xbofELj+MTvN9dGbyvdnkRIFclQlvdn3mOz7SO4dI4zkc0v15CduHp39S78/8w7c7QAAA==",
+  "author": "AugustineKajur",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dal_Tadka-Delhi.jpg"
+ },
+ "vermicelli-upma": {
+  "src": "/recipes/vermicelli-upma.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoKAAgAA4BaJYgCdAEWudOvQJlAAP71ga906/KepkGBYVxDoFTdLZ9fLAjBy+WZwxHRtCfnZQkLfyVq6IR97hgYCy8ksZjW+AAAAA==",
+  "author": "Sutapa Pal",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vermacilli_Upma-Noida-UP-SP006.jpg"
+ },
+ "paneer-paratha": {
+  "src": "/recipes/paneer-paratha.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoKAAgAA4BaJYwC7AYoBqapXYwAAP6tn4am0+5kto6pD+nQ6ERfMcXgPHQc18/lmdw0zfPE21hh8uHajWedau2axEGoULFoAAA=",
+  "author": "Neha Sonal",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sattu_Ke_Parathe.JPG",
+  "shows": "a sattu-stuffed paratha"
+ },
+ "aloo-gobi": {
+  "src": "/recipes/aloo-gobi.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoKAAgAA4BaJYgCdAYplLte5BYAAP6OJ0AgpCmlrkajO6j6qpXvQuKTDsZemDiV6Pi4Gz6nLWhy7lmd4TNkXMVQAAA=",
+  "author": "Miansari66",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Aaloo_Gobhi.JPG"
+ },
+ "rajma-chawal": {
+  "src": "/recipes/rajma-chawal.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABQAgCdASoKAAgAA4BaJbACdAYtpwfCAIyvuQAA/sB6U1Con3wiFy6w+exy+VfH6ckCs8axeCfce1ziquZtnPO3Ny5FG8YDuiJ62b91VAAAAA==",
+  "author": "Scott Veg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rajma_Red_Kidney_Bean_dish_India.jpg",
+  "shows": "the rajma without rice"
+ },
+ "chole": {
+  "src": "/recipes/chole.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoKAAgAA4BaJbACdAEDfDhP1dYAAP7B0560Qc43m8Xv34Z5oAxjTjJOg+n+nIvKI28W0OCJkmy0WRHsft39DtutHdZ4lpya8qAAAA==",
+  "author": "Unknown",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chana_masala_Vikings_Luxury_Dinner_Buffet_textures_26_January_2025_Philippines6.jpg"
+ },
+ "kadhi-pakora": {
+  "src": "/recipes/kadhi-pakora.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoKAAgAA4BaJQBYdiFqrS9lAAD+6lqYciyO0JUZ9KSeBVODrDo+htiY+jp8Ygu8WMy6PDaWYA8gY342F+VQAAAA",
+  "author": "Dr. Raju Kasambe",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kadhi_Gole_Food_by_Ms_Ujwala_Kasambe_DSCN9907_(7).jpg",
+  "shows": "kadhi gole, the Maharashtrian version"
+ },
+ "baingan-bharta": {
+  "src": "/recipes/baingan-bharta.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoKAAgAA4BaJbACdAD0Z5EKVwAA/so9MDc40uLm3+amBW7jcB9U8m7E41bcKyXlpaxJrRMJj2cfsw64sjIPfylKvTXMAAAA",
+  "author": "Zeel Patel",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Baingan_Ka_Bharta.JPG"
+ },
+ "bhindi-masala": {
+  "src": "/recipes/bhindi-masala.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoKAAgAA4BaJYgCw7EQXI/fPEIAAP7qOiwvsBe/9GLIu42cUnZ9Ta32qXVlx41A0dH8vCLLu5WvJUQp6qPhsSPJWLZAxhU4AAA=",
+  "author": "Shreya Shetty",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bhindi_Fry.JPG"
+ },
+ "lemon-rice": {
+  "src": "/recipes/lemon-rice.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoKAAgAA4BaJaACdAEWteyS7dV2CAD+rZG4EgBb2QTCHxVs3z3W/W6+KCGwjcjssS9h8YeCtEzhPSnMldQoO4ue5U5MB22ZelE4YUuGJAA=",
+  "author": "Ganesh Gore",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lemon_Rice_in_Kerala.jpg"
+ },
+ "curd-rice": {
+  "src": "/recipes/curd-rice.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoKAAgAA4BaJYwCdAD0OwapB1AA/sB9QwznkZI5MhmueiR4g1abaGLKXoEhPqnDVS8vavTyBlxJ9TBxkGSWAAAA",
+  "author": "Simranjeet Sidhu",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Curd_rice.2.jpg"
+ },
+ "matar-paneer": {
+  "src": "/recipes/matar-paneer.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABQAgCdASoKAAgAA4BaJbACdLoAAxxb+BmjsgAA/VBKQdHIFEOOBOtc1oelYcSw05G3eOsPT6kZkANXv0fu//yeGZKgATFsc78tvvRQnZLAAA==",
+  "author": "Mdsmds0",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Matar-Paneer.JPG"
+ },
+ "dal-makhani": {
+  "src": "/recipes/dal-makhani.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoKAAgAA4BaJZACdAYrna/Qg9QAAP1v5q7vREAFWB2XVElw/eUN3A/NAxOElFN15bGw/0DrwqeLHWeg4B+AAA==",
+  "author": "Miansari66",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Dal_Makhani..JPG"
+ },
+ "kadai-paneer": {
+  "src": "/recipes/kadai-paneer.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoKAAgAA4BaJZACdAELXbChzeAA995kYB+CcKPgPx17JW4fH2/5CLYH7wp1XcAM8d8htFDvYd12Owsfmt7sRgAA",
+  "author": "Zeel Patel",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Panner_Kadai.JPG"
+ },
+ "aloo-matar": {
+  "src": "/recipes/aloo-matar.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoKAAgAA4BaJbACdAEQzN2uGDAA/rO8GODTRqxap8v1BocFklkhNQarsSd3IPLZRX5uie0fPe+yR5VsmG9Whe+QPRCYgAAA",
+  "author": "Zeel Patel",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aloo_Matar.JPG"
+ },
+ "undhiyu": {
+  "src": "/recipes/undhiyu.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoKAAgAA4BaJbACdADZjgvoAAD8tPrvBtomb3yVrbCHVs6/lpYCX7uNkcn8kIOMhhrKNVO09OIfQzM92fEVUdf5Qg5SsaAAAAA=",
+  "author": "Jatan1992",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Undhiyu.jpg"
+ },
+ "chicken-biryani": {
+  "src": "/recipes/chicken-biryani.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoKAAgAA4BaJZACdAEQXLuynQAA/t36vvUf/UOUbai1Cm4EWyS3tnoediS+cLVB6xptE7vPQTnKwtnuWiSPAf+kPAAAAA==",
+  "author": "Sarkar Sayantan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chicken_Biriyani_-_Mughlai_cuisine-2.jpg"
+ },
+ "chicken-curry": {
+  "src": "/recipes/chicken-curry.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAABQAgCdASoKAAgAA4BaJbACdG1/ApCceer6bCAA4ZwRpQMw2230cwpGmmkG5wrxyUpdI/i0mo/R2IFpwt3wQSXxeDgk74BbAAA=",
+  "author": "Nandhinikandhasamy",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chicken_Gravy_03.jpg"
+ },
+ "butter-chicken": {
+  "src": "/recipes/butter-chicken.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoKAAgAA4BaJZgCdAEQCSjwAAD+ia1SjiY9jBoCna1jao/oPxVLtPKcKlHT8F60WQXOpRh4JgAAAA==",
+  "author": "Vis M",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Butter_Chicken,_City_Grill_Kottayam.jpg"
+ },
+ "jeera-aloo": {
+  "src": "/recipes/jeera-aloo.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoKAAgAA4BaJbACdAEe2ObARP1QAPxoAgFxq+tWClPy8Ml4ZitKJR9jSBRENn6Gv5ijuAkoxPrN8kCl2IMWOcS4zQg/tnWE2O/ABJOXeAAAAA==",
+  "author": "Kanikatwl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jeera_aloo_served_with_sprouts_and_dal.jpg"
+ },
+ "masala-omelette": {
+  "src": "/recipes/masala-omelette.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoKAAgAA4BaJZgCdADdsoO6NAAA/uaXxidnH0rXwKClss1c+194KbOt7gKnqHLo8hbCl8km4PBxM4RFCnAAAA==",
+  "author": "Nsachar22",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Masala_omelette_with_onion,_green_chilli_and_lemon_on_banana_leaf.jpg"
+ },
+ "palak-paneer": {
+  "src": "/recipes/palak-paneer.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAgCdASoKAAgAA4BaJZgAAu0Hjw658l0AAP6DziM93Ol2ga8igmN3/dgNK5ywoK5t/69Uxmd+C18AAAA=",
+  "author": "Biswarup Ganguly",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Palak_Paneer_-_Hyatt_Hyderabad_Gachibowli_-_Hyderabad_2023-04-28_7789.jpg"
+ },
+ "gatte-ki-sabzi": {
+  "src": "/recipes/gatte-ki-sabzi.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoKAAgAA4BaJaACdH8AE6q+vQAA/vSeAuZRqOaeIPo0OEQ8RTHFtY5/7z9C+qO94ojkuM8emp5ldralFslNCAAA",
+  "author": "Lopanayak",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gattekisabjiwithamranthleavesparatha_Rayagada_Odisha_0018.jpg"
+ },
+ "pav-bhaji": {
+  "src": "/recipes/pav-bhaji.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoKAAgAA4BaJbACdAEfhzJjLr4AAPYMUNFNIpPg4KCaWIlOE0evCdDtikXLGmhwxT22m+T43WnbO7YCo0giKV29VQAAAA==",
+  "author": "TriptaG",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bhaji_Pauv.JPG"
+ },
+ "fodni-chi-poli": {
+  "src": "/recipes/fodni-chi-poli.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoKAAgAA4BaJQBOgBuIOdx2WAD+g/t8DwN1mbq+Bub7Xexra3ayiiy8kOQTa+d6zmYCfcCL8ZT7Wq7djRHsbjw6Cm1lb04NLdgb/Q4AAAA=",
+  "author": "Shreya13jain",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bread_poha_with_vegetables.jpg",
+  "shows": "bread upma, a close cousin"
+ },
+ "phodnicha-bhaat": {
+  "src": "/recipes/phodnicha-bhaat.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoKAAgAA4BaJbACdADcdaIdAAD+bEvviuwr/XRhrPvr1pXzZmJtSyzXMBrBX0xFw4yTl/ypfTWf7fJbAAA=",
+  "author": "Mkr.lines",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:LEMON_PULIHORA.JPG",
+  "shows": "lemon pulihora, another tempered rice"
+ },
+ "dal-paratha": {
+  "src": "/recipes/dal-paratha.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoKAAgAA4BaJbACdAECpWLiGg3IAPuZjrs5Yitj2DtobAX9l1pG+0dUOSrDwXgF8CLgk0j527Oo4yba5ZP3xE15FhuEXQAA",
+  "author": "Mdsmds0",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aloo_Paratha.JPG",
+  "shows": "aloo paratha"
+ },
+ "rice-cutlets": {
+  "src": "/recipes/rice-cutlets.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoKAAgAA4BaJZgCdAYoBbTx0T0GgAD8/dsDygKJy6krBPNMrsMK7bvFjcOCV2T5I0SHuno0e/wzLQXlyM7g1tyzumqAAA==",
+  "author": "Nickispeaki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vegetable_cutlets_with_cabbage.jpg",
+  "shows": "vegetable cutlets"
+ },
+ "cabbage-sabzi": {
+  "src": "/recipes/cabbage-sabzi.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoKAAgAA4BaJYgCdAEO9GazmXAA/qw7ms7SE3m78rQgddWEYVnqcQK+MCIBe1wTKIn/9+1KhWr4eKN4QAA=",
+  "author": "Booradleyp1",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cabbage_curry.jpg",
+  "shows": "a cabbage curry"
+ },
+ "paneer-butter-masala": {
+  "src": "/recipes/paneer-butter-masala.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoKAAgAA4BaJYgCdADb7CEGAAD4RCLSmCpg6uopBjirD6Tkvo2F9K+rpeAAAA==",
+  "author": "Gpkp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Paneer_Butter_Masala_(2026).jpg"
+ },
+ "egg-fried-rice": {
+  "src": "/recipes/egg-fried-rice.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoKAAgAA4BaJZACdADhSW6odgAA/uIPUwKqkUWL5fwSqoaiPO8bXb/f/nW2moUb/LN4AnrwhfOvh4oldMAAAA==",
+  "author": "Kakei.R",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Eggs_and_Green_peppers_fried_rice_(9123923411).jpg"
+ },
+ "masala-dosa": {
+  "src": "/recipes/masala-dosa.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABQAgCdASoKAAgAA4BaJbACdG1/Asij244T/0AA/tYkAO0l2FyJnd95ODAH1+PeCFu8Qdgf7GjtPDb3eu4Zu6gGDAAAAA==",
+  "author": "Devika",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:A_crispy_golden_dosa.jpg",
+  "shows": "a dosa before filling"
+ },
+ "sambar-rice": {
+  "src": "/recipes/sambar-rice.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoKAAgAA4BaJbACdLoAAnHR7oVAAOAt4Prfw/RDQChfMNky12QzMvSl6weMtsu/jX559dijvqWDfR3kjcl+hAAA",
+  "author": "Devika.pujari",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Bisi_Bele_Bath.jpg"
+ },
+ "lauki-chana-dal": {
+  "src": "/recipes/lauki-chana-dal.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAgCdASoKAAgAA4BaJbACdLoAAv44paSpAAD+k2CwTxls5km3Fud+BX0mPLwDsXf59gbUPqg0N//C5SmKDglWeqP4vAeS/ZpbUOAA",
+  "author": "Sonia Goyal Jaipur",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lauki_Chana_Dal_Recipe_From_North_Indian_Cuisine_By_Sonia_Goyal.jpg"
+ },
+ "dal-dhokli": {
+  "src": "/recipes/dal-dhokli.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABQAgCdASoKAAgAA4BaJaACdAEQg/kkjIf60AAA/soxwvuJpkRQOSz/VQKZgVF+B2+0jM73coiGv3YoftWnHgpyrEO5W9r9gVhFHyAA",
+  "author": "KartikMistry",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dal_Dhokali.jpg"
+ },
+ "moong-dal-khichdi": {
+  "src": "/recipes/moong-dal-khichdi.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoKAAgAA4BaJagCdAYoBbXkPMugAPjZoyhTdMJs6dWdSqeoZ2Z1GTFSCS1DWk1hZ5+/UxFfyP0MznirZvvq6fsjtg4A2vGdYoFMAAAA",
+  "author": "Miansari66",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Khichdi_(Khichrri).JPG"
+ },
+ "gajar-matar": {
+  "src": "/recipes/gajar-matar.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAABwAQCdASoKAAgAA4BaJYwCdAFAAAD+8/T1ZJkkch/UIJV7oqjFQAAA",
+  "author": "Ravindernav",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gajar-matar_ki_sabzi.jpg"
+ },
+ "keema-matar": {
+  "src": "/recipes/keema-matar.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoKAAgAA4BaJbACdAELVn1fsDgAAPj96CNT7wQW1M4Fs2mnXH2B1A/j1f9SfugTvbEKCdno6YwQ7RdRvgkMpId+ynY+POiR1hkJ37etQi1R2ov+HAAAAA==",
+  "author": "Kyu3a",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Keema_Curry_in_Aichi_Halal_Bazaar.jpg",
+  "shows": "keema without peas"
+ },
+ "egg-curry": {
+  "src": "/recipes/egg-curry.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoKAAgAA4BaJbACdAELYHji2sUAAPz3bF3zAIwW7YRAB/vIIK8aEFunY1BePhF3he4tmkKEcHe+WisJBsUqynk+wGEyiOovWQHbV4Qi3OrF4AAA",
+  "author": "Devika",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Egg_curry_(9188959191).jpg"
+ },
+ "goan-prawn-curry": {
+  "src": "/recipes/goan-prawn-curry.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoKAAgAA4BaJbACdLoAAnYxR8NkAP2cMfupSVX8eC5XVA96z3jpi3CVY1e+HaQwg+POiYMDYAAAAA==",
+  "author": "Biswarup Ganguly",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Prawn_Curry_-_Dum_Dum_-_Kolkata_2012-04-22_2089.JPG",
+  "shows": "a Bengali prawn curry"
+ },
+ "sev-tameta": {
+  "src": "/recipes/sev-tameta.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoKAAgAA4BaJYgCdAEed/iL7E+a4AD+3PnuEDnvEs8erZ6yQbQjeed0zXN/J8N6dZo5j5WJtxjOuBxOLHwHdAEAAAA=",
+  "author": "Gautam Parmar22",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sev_tameta_nu_shak.jpg"
+ },
+ "chicken-pulao": {
+  "src": "/recipes/chicken-pulao.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoKAAgAA4BaJbACdAEO4e9FGv4AAP1T+dTurcn6/IDPAlrrgJF8rEd/qbxdRQvLUTskT+Poc+ho/8G4yeqZoWd1WyMjYwPAAAA=",
+  "author": "Radhika41",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chicken_pulav.jpg"
+ },
+ "veg-pulao": {
+  "src": "/recipes/veg-pulao.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoKAAgAA4BaJQAAS5/GlJwkAPYo5zQP9tI+hUa24E9bIj5aj6H35ATgGyN3lBpc+6AmFmBpQAA=",
+  "author": "Seena.ge",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vegetable_pulav.JPG"
+ },
+ "tomato-rasam": {
+  "src": "/recipes/tomato-rasam.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoKAAgAA4BaJZQCdAD7FZ7fZgaAAPsiiRFXsEw2TUIeW9s1nvIieeAHg5NS17ch+Xal9i4F6hjPtEcn56FeJqm6B84AAA==",
+  "author": "Miansari66",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rasam.JPG"
+ },
+ "mix-veg": {
+  "src": "/recipes/mix-veg.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoKAAgAA4BaJZACdAD0uIMcLFsgAP7CngMnb0gsgT6ifqfgM2xO+D+HeeV/DXl4IIexzz43aY/mjabXW4XkCkxHXB+1bU5jBK1pVAgA",
+  "author": "Dolon Prova",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mixed_vegetable_curry_1.jpg",
+  "shows": "a mixed vegetable curry"
+ },
+ "masala-roti-chips": {
+  "src": "/recipes/masala-roti-chips.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAQCdASoKAAgAA4BaJQBOgBraTkAAzj3kP58kk3ifUL523XA61ElZymIgPGuVtWfcXZYUQ6QBV624o7Uw7CKcwj3easSLszDan7zwAAA=",
+  "author": "Jay87.mehta",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Khakhra.JPG",
+  "shows": "khakhra"
+ },
+ "sabudana-khichdi": {
+  "src": "/recipes/sabudana-khichdi.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoKAAgAA4BaJQBdgMWltSwhOeAA+5e6gomCHuBoRovPrjtKwat6AfKNe+47mYLPdDa5Gk+kZmo4DDGSEeTIsq58+bgAAA==",
+  "author": "Mrudit161187",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=40991675"
+ },
+ "veg-frankie": {
+  "src": "/recipes/veg-frankie.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoKAAgAA4BaJbACdLoAAndTaNcuAAD+zfdnhJvnF6lHljIU94lluC9rpSJuDcoXU9OE53mV+HjOX0sLo1+/DCGBB/i2Xw70cAAAAA==",
+  "author": "Akashdoley13",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Veg_roll_at_GS_hotel.jpg"
+ },
+ "bread-upma": {
+  "src": "/recipes/bread-upma.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoKAAgAA4BaJaACdAEQzYzBssJIAAD+a11hsPh+x8Je8b7ucOgLi2kDSDDbVjojvDPqVN1TcaP6GvaLcQrpqsvat2qFWdxQbUk4XSdyp7gAAA==",
+  "author": "Kanikatwl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bread_poha-.JPG"
+ },
+ "fish-curry": {
+  "src": "/recipes/fish-curry.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoKAAgAA4BaJbACdADbmHQXUADicTlpwMIWvL3P83vsyNx3wQTWj5Ry+Oa4ZBznfusHC260E9iw17Lx8XL1FvHCQK3tRZUAAAA=",
+  "author": "Atudu",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Alu_ar_dhonepata_diye_Boyal_machher_jhol.jpg"
+ },
+ "mutton-rogan-josh": {
+  "src": "/recipes/mutton-rogan-josh.jpg",
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoKAAgAA4BaJbACdADbYclpvQAA/e2Tz+8maxNhjR9CBKFspqNrz3sKY+nmS8KMcn1GH6P2f2Wyi1m9kIVCZgP4VyPP/blcjacq+wu/l4eewuiD0Y6M6AAA",
+  "author": "Spice Eats",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rogan_Josh_Kashmiri.jpg"
+ }
+}
